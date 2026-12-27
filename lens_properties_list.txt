@@ -79,7 +79,7 @@ Dyson1959              projection_lens_Dyson    350.5                   0.47    
 
                                                                         object_space      object          image
 filename               lens_type                focal_length(mm)        NA                FFOV(mm)        FFOV(mm)        N_surfaces        N_elements        ref
-7301707                lithography_lens                                 0.68              106.0           26.5            62                31                Shafer2007
+7301707                lithography_lens                                 1.10              106.0           26.5            62                31                Shafer2007
 7301707-spherical      lithography_lens                                 0.68              106.0           26.5            62                31                Shafer2007 (but using only spherical surfaces)
 
                                                                         image_space
