@@ -1,8 +1,8 @@
                                                                     image_space
 filename               lens_type                focal_length(mm)        f-number        FFOV(deg)        N_surfaces        N_elements        ref
 528155                 camera                   239.89                  8               53.2             8                 6                 Goerz1894
-895045a                camera                   93.2                    12.5            60.0             6                 4                 Rudolph1908
-895045b                camera                   79.4                    12.5            60.0             4                 4                 Rudolph1908
+895045a                camera                   101.1                   12.5            60.0             6                 4                 Rudolph1908
+895045b                camera                   100.0                   12.5            60.0             4                 4                 Rudolph1908
 1792917                camera                   100.2                   4.5             65.0             10                6                 Merte1931
 1843519                camera                   100.0                   2.2             16.0             6                 4                 Richter1932
 1975678                camera                   92.6                    1.5             42.0             10                7                 Bertele1934
