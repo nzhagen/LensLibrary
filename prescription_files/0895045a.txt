@@ -1,8 +1,8 @@
 System/Prescription Data
 
-File : C:\Users\nh\Desktop\0895045a.zmx
+File : G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\895045a.zmx
 Title: Rudolph's Zeiss Protar
-Date : 6/12/2021
+Date : 2026-12-29
 
 
 GENERAL LENS DATA:
@@ -32,26 +32,26 @@ OPD Modulo 2 Pi         :	Off
 Temperature (C)         : 	   2.00000E+001
 Pressure (ATM)          : 	   1.00000E+000
 Adjust Index Data To Environment  :	Off
-Effective Focal Length  :	        93.19676	(in air at system temperature and pressure)
-Effective Focal Length  :	        93.19676	(in image space)
-Back Focal Length       :	        92.42215
-Total Track             :	        103.5221
+Effective Focal Length  :	        96.28262	(in air at system temperature and pressure)
+Effective Focal Length  :	        96.28262	(in image space)
+Back Focal Length       :	        93.23307
+Total Track             :	        104.2331
 Image Space F/#         :	            12.5
 Paraxial Working F/#    :	            12.5
-Working F/#             :	        12.35096
+Working F/#             :	        12.47079
 Image Space NA          :	      0.03996804
-Object Space NA         :	    3.72787e-010
-Stop Radius             :	        3.394033
-Paraxial Image Height   :	        53.80717
+Object Space NA         :	   3.851305e-010
+Stop Radius             :	        3.469005
+Paraxial Image Height   :	        55.58879
 Paraxial Magnification  :	               0
-Entrance Pupil Diameter :	        7.455741
-Entrance Pupil Position :	        4.643091
-Exit Pupil Diameter     :	        7.756914
-Exit Pupil Position     :	       -97.10536
+Entrance Pupil Diameter :	        7.702609
+Entrance Pupil Position :	        5.061313
+Exit Pupil Diameter     :	        7.781821
+Exit Pupil Position     :	       -97.38994
 Field Type              : 	Angle in degrees
 Maximum Radial Field    :	              30
 Primary Wavelength [µm] :	       0.5875618
-Angular Magnification   :	       0.9597488
+Angular Magnification   :	         0.98863
 Lens Units              :	   Millimeters
 Source Units            :	   Watts 
 Analysis Units          :	   Watts/cm^2 
@@ -83,14 +83,14 @@ SURFACE DATA SUMMARY:
 
 Surf       	Type        	Radius        	Thickness           	Glass        	Diameter        	Conic        	Comment
  OBJ	 STANDARD	       Infinity	       Infinity	                     	             0	              0	 
-   1	 STANDARD	           17.5	            2.9	 1.648900, 25.450000	      11.68486	              0	 
-   2	 STANDARD	            5.8	            1.3	 1.603100, 28.990000	       8.19931	              0	 
-   3	 STANDARD	           18.6	            1.5	                     	      8.148021	              0	 
- STO	 STANDARD	       Infinity	            1.5	                     	      6.778005	              0	 
-   5	 STANDARD	          -12.8	            1.1	 1.515400, 42.550000	      7.969518	              0	 
-   6	 STANDARD	           18.6	            2.8	 1.611200, 41.320000	      10.75762	              0	 
-   7	 STANDARD	          -14.3	       92.42215	                     	      11.51357	              0	 
- IMA	 STANDARD	       Infinity	               	                     	      104.9709	              0	 
+   1	 STANDARD	           17.5	            2.9	 1.648900, 25.450000	      12.29445	              0	 
+   2	 STANDARD	            5.8	            1.8	 1.603100, 28.990000	      8.629176	              0	 
+   3	 STANDARD	           18.6	            1.5	                     	      8.298441	              0	 
+ STO	 STANDARD	       Infinity	            1.5	                     	      6.929662	              0	 
+   5	 STANDARD	          -12.8	            1.1	 1.515400, 42.550000	       8.10853	              0	 
+   6	 STANDARD	           18.6	            2.2	 1.611200, 41.320000	      11.01198	              0	 
+   7	 STANDARD	          -14.3	       93.23307	                     	       11.2233	              0	 
+ IMA	 STANDARD	       Infinity	               	                     	       109.068	              0	 
  
 
 
@@ -117,13 +117,13 @@ Surface IMA STANDARD
 EDGE THICKNESS DATA:
 
 Surf           	Edge
-   1 	      3.593155
-   2 	      0.054438
-   3 	      1.048345
- STO 	      0.863951
-   5 	      2.530757
-   6 	      0.795342
-   7 	     93.632096
+   1 	      3.708676
+   2 	      0.344825
+   3 	      1.031298
+ STO 	      0.840961
+   5 	      2.592664
+   6 	      0.219299
+   7 	     94.380145
  IMA 	      0.000000
  
 SOLVE AND VARIABLE DATA:
@@ -172,11 +172,11 @@ Surf           	R11           	R12            	R13                 	X          	
 
   1 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
-    	  0.0000000000 	  0.0000000000 	  1.0000000000 	-4.200000000E+000 	 0.000000000E+000
+    	  0.0000000000 	  0.0000000000 	  1.0000000000 	-4.700000000E+000 	 0.000000000E+000
 
   2 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
-    	  0.0000000000 	  0.0000000000 	  1.0000000000 	-1.300000000E+000 	 0.000000000E+000
+    	  0.0000000000 	  0.0000000000 	  1.0000000000 	-1.800000000E+000 	 0.000000000E+000
 
   3 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
@@ -196,11 +196,11 @@ Surf           	R11           	R12            	R13                 	X          	
 
   7 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
-    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 6.900000000E+000 	 0.000000000E+000
+    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 6.300000000E+000 	 0.000000000E+000
 
   8 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
-    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 9.932214648E+001 	 0.000000000E+000
+    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 9.953306927E+001 	 0.000000000E+000
 
  
 GLOBAL SURFACE CENTER OF CURVATURE POINTS:
@@ -208,13 +208,13 @@ GLOBAL SURFACE CENTER OF CURVATURE POINTS:
 Reference Surface: 3
 
 Surf             	X              	Y              	Z
-  1 	  0.0000000000 	  0.0000000000 	 13.3000000000 	
-  2 	  0.0000000000 	  0.0000000000 	  4.5000000000 	
+  1 	  0.0000000000 	  0.0000000000 	 12.8000000000 	
+  2 	  0.0000000000 	  0.0000000000 	  4.0000000000 	
   3 	  0.0000000000 	  0.0000000000 	 18.6000000000 	
   4              	-              	-              	- 	
   5 	  0.0000000000 	  0.0000000000 	 -9.8000000000 	
   6 	  0.0000000000 	  0.0000000000 	 22.7000000000 	
-  7 	  0.0000000000 	  0.0000000000 	 -7.4000000000 	
+  7 	  0.0000000000 	  0.0000000000 	 -8.0000000000 	
   8              	-              	-              	- 	
  
 ELEMENT VOLUME DATA:
@@ -231,10 +231,10 @@ for ray tracing purposes may be listed more than once yielding
 incorrect total mass estimates.
 
                             	 Volume cc   	Density g/cc       	Mass g
-Element surf   1 to 2   	      0.392310 	      0.000000 	      0.000000
-Element surf   2 to 3   	      0.038418 	      0.000000 	      0.000000
-Element surf   5 to 6   	      0.177646 	      0.000000 	      0.000000
-Element surf   6 to 7   	      0.183099 	      0.000000 	      0.000000
+Element surf   1 to 2   	      0.447215 	      0.000000 	      0.000000
+Element surf   2 to 3   	      0.067423 	      0.000000 	      0.000000
+Element surf   5 to 6   	      0.189760 	      0.000000 	      0.000000
+Element surf   6 to 7   	      0.119227 	      0.000000 	      0.000000
 Total Mass:                                           	      0.000000
  
 F/# DATA:
@@ -243,9 +243,9 @@ F/# calculations consider vignetting factors and ignore surface apertures.
 
      Wavelength:	     	    0.486133    	     	    0.587562    	     	    0.656273    	
 #	            Field       	Tan       	Sag      	Tan       	Sag      	Tan       	Sag
-1	          0.00 (deg):	  12.2735 	  12.2735	  12.3510 	  12.3510	  12.3919 	  12.3919
-2	         20.00 (deg):	  13.7950 	  12.9730	  13.9167 	  13.0590	  13.9779 	  13.1042
-3	         30.00 (deg):	  16.2493 	  14.2249	  16.4789 	  14.3253	  16.5883 	  14.3780
+1	          0.00 (deg):	  12.4102 	  12.4102	  12.4708 	  12.4708	  12.5053 	  12.5053
+2	         20.00 (deg):	  13.7807 	  13.0949	  13.8869 	  13.1632	  13.9420 	  13.2018
+3	         30.00 (deg):	  15.9486 	  14.3575	  16.1629 	  14.4380	  16.2658 	  14.4830
  
 CARDINAL POINTS:
 
@@ -255,28 +255,28 @@ The index in both the object space and image space is considered.
 
                                  	Object Space           	Image Space
 W = 	0.486133	
-Focal Length          : 	         -92.501743 	          92.501743
-Focal Planes          : 	         -84.092386 	          -0.648318
-Principal Planes      : 	           8.409357 	         -93.150060
-Anti-Principal Planes : 	        -176.594128 	          91.853425
-Nodal Planes          : 	           8.409357 	         -93.150060
-Anti-Nodal Planes     : 	        -176.594128 	          91.853425
+Focal Length          : 	         -95.643207 	          95.643207
+Focal Planes          : 	         -89.482549 	          -0.605554
+Principal Planes      : 	           6.160659 	         -96.248761
+Anti-Principal Planes : 	        -185.125756 	          95.037654
+Nodal Planes          : 	           6.160659 	         -96.248761
+Anti-Nodal Planes     : 	        -185.125756 	          95.037654
 
 W = 	0.587562	(Primary)
-Focal Length          : 	         -93.196757 	          93.196757
-Focal Planes          : 	         -84.802388 	           0.000000
-Principal Planes      : 	           8.394369 	         -93.196757
-Anti-Principal Planes : 	        -177.999145 	          93.196757
-Nodal Planes          : 	           8.394369 	         -93.196757
-Anti-Nodal Planes     : 	        -177.999145 	          93.196757
+Focal Length          : 	         -96.282617 	          96.282617
+Focal Planes          : 	         -90.126568 	           0.000000
+Principal Planes      : 	           6.156049 	         -96.282617
+Anti-Principal Planes : 	        -186.409185 	          96.282617
+Nodal Planes          : 	           6.156049 	         -96.282617
+Anti-Nodal Planes     : 	        -186.409185 	          96.282617
 
 W = 	0.656273	
-Focal Length          : 	         -93.541320 	          93.541320
-Focal Planes          : 	         -85.151230 	           0.327264
-Principal Planes      : 	           8.390090 	         -93.214056
-Anti-Principal Planes : 	        -178.692551 	          93.868585
-Nodal Planes          : 	           8.390090 	         -93.214056
-Anti-Nodal Planes     : 	        -178.692551 	          93.868585
+Focal Length          : 	         -96.607541 	          96.607541
+Focal Planes          : 	         -90.452517 	           0.311844
+Principal Planes      : 	           6.155024 	         -96.295697
+Anti-Principal Planes : 	        -187.060058 	          96.919385
+Nodal Planes          : 	           6.155024 	         -96.295697
+Anti-Nodal Planes     : 	        -187.060058 	          96.919385
  
 PHYSICAL OPTICS PROPAGATION SETTINGS SUMMARY:
 
@@ -347,10 +347,10 @@ Output Pilot Radius                    : Best Fit
 FILES USED:
 
 Zemax File
-  C:\Users\nh\Desktop\0895045a.zmx
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\895045a.zmx
 Session File
-  C:\Users\nh\Desktop\0895045a.SES
-  C:\Users\nh\Desktop\0895045a.ZDA
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\895045a.SES
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\895045a.ZDA
 Glass Catalogs
   C:\Users\nh\Documents\Zemax\GLASSCAT\SCHOTT.AGF
 Coating Data

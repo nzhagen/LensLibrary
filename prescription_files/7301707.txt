@@ -1,21 +1,26 @@
 System/Prescription Data
 
-File : E:\SEND_TO_LAB\Shafer2007.zmx
+File : G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\7301707.zmx
 Title: 
-Date : 2024-11-05
+Date : 2026-12-29
 
 
 GENERAL LENS DATA:
 
 Surfaces                : 	              64
-Stop                    : 	              20
-System Aperture         : 	Entrance Pupil Diameter = 	1000
+Stop                    : 	              55
+System Aperture         : 	Object Space NA = 	0.25
 Fast Semi-Diameters     :	On 
 Field Unpolarized       :	On
 Convert thin film phase to ray equivalent :	On 
 J/E Conversion Method   :	X Axis Reference  
 Glass Catalogs          : 	SCHOTT MISC
-Ray Aiming              :	Off
+Ray Aiming              :	Real Reference, Cache On
+X Pupil Shift           :               0
+Y Pupil Shift           :               0
+Z Pupil Shift           :               0
+X Pupil Compress        :               0
+Y Pupil Compress        :               0
 Apodization             : 	Uniform, factor = 	  0.00000E+000
 Reference OPD           :	Exit Pupil  
 Paraxial Rays Setting   :	Ignore Coordinate Breaks  
@@ -28,24 +33,24 @@ Pressure (ATM)          : 	   1.00000E+000
 Adjust Index Data To Environment  :	Off
 Effective Focal Length  :	        3895.847	(in air at system temperature and pressure)
 Effective Focal Length  :	        3895.847	(in image space)
-Back Focal Length       :	        974.0117
-Total Track             :	        1359.794
-Image Space F/#         :	        3.895847
-Paraxial Working F/#    :	       0.5341245
-Working F/#             :	       0.5485616
-Image Space NA          :	       0.6834013
-Object Space NA         :	       0.2278714
-Stop Radius             :	        28.11615
+Back Focal Length       :	        973.9641
+Total Track             :	            1360
+Image Space F/#         :	        3.436294
+Paraxial Working F/#    :	        0.484124
+Working F/#             :	       0.5000039
+Image Space NA          :	       0.7184204
+Object Space NA         :	            0.25
+Stop Radius             :	        96.09406
 Paraxial Image Height   :	        13.25003
 Paraxial Magnification  :	       0.2500006
-Entrance Pupil Diameter :	            1000
-Entrance Pupil Position :	        2096.493
-Exit Pupil Diameter     :	        219.8579
-Exit Pupil Position     :	        117.4791
+Entrance Pupil Diameter :	        1133.735
+Entrance Pupil Position :	       -2235.469
+Exit Pupil Diameter     :	        364.9401
+Exit Pupil Position     :	       -159.7196
 Field Type              : 	Object height in Millimeters
 Maximum Radial Field    :	              53
-Primary Wavelength [µm] :	            0.55
-Angular Magnification   :	        4.548393
+Primary Wavelength [µm] :	           0.193
+Angular Magnification   :	         3.43645
 Lens Units              :	   Millimeters
 Source Units            :	   Watts 
 Analysis Units          :	   Watts/cm^2 
@@ -69,76 +74,76 @@ Vignetting Factors
 Wavelengths     : 1
 Units: µm
  #       	Value       	Weight
- 1 	      0.550000 	      1.000000
+ 1 	      0.193000 	      1.000000
  
 SURFACE DATA SUMMARY:
 
 Surf       	Type        	Radius        	Thickness           	Glass        	Diameter        	Conic        	Comment
  OBJ	 STANDARD	       Infinity	             40	                     	           106	              0	 
-   1	 STANDARD	       Infinity	             10	 1.560491,  0.000000	      122.7377	              0	 
-   2	 STANDARD	       Infinity	              1	                     	      125.3853	              0	 
-   3	 EVENASPH	        1188.66	       21.46822	 1.560491,  0.000000	      127.2049	              0	 
-   4	 STANDARD	      -325.0555	              1	                     	      128.6965	              0	 
-   5	 STANDARD	        155.617	       22.93493	 1.560491,  0.000000	      128.1364	              0	 
-   6	 STANDARD	       727.5369	       18.17489	                     	       124.202	              0	 
-   7	 STANDARD	       -192.646	       14.99983	 1.560491,  0.000000	      121.7937	              0	 
-   8	 EVENASPH	       273.8814	       50.66551	                     	      121.2003	              0	 
-   9	 STANDARD	      -77.02075	       45.51634	 1.560491,  0.000000	      124.0589	              0	 
-  10	 STANDARD	      -114.6046	              1	                     	      164.4254	              0	 
-  11	 STANDARD	      -109987.5	       40.29374	 1.560491,  0.000000	      181.1464	              0	 
-  12	 STANDARD	      -208.7614	              1	                     	      186.5693	              0	 
-  13	 STANDARD	       312.0471	       37.89677	 1.560491,  0.000000	      183.3531	              0	 
-  14	 EVENASPH	      -391.3797	              1	                     	      178.7936	              0	 
-  15	 STANDARD	       140.7924	       38.27991	 1.560491,  0.000000	      159.8443	              0	 
-  16	 STANDARD	       595.0443	              1	                     	       144.925	              0	 
-  17	 STANDARD	       89.63671	       32.20488	 1.560491,  0.000000	      120.2663	              0	 
-  18	 STANDARD	       111.6083	       19.05422	                     	      92.79778	              0	 
-  19	 EVENASPH	      -429.3971	       18.20966	 1.560491,  0.000000	      78.86421	              0	 
- STO	 STANDARD	       98.22608	       50.23233	                     	       59.8592	              0	 
-  21	 STANDARD	      -61.70331	        11.9999	 1.560491,  0.000000	      72.61653	              0	 
-  22	 STANDARD	       1661.483	       49.69153	                     	      91.41352	              0	 
-  23	 STANDARD	      -344.8297	       42.08524	 1.560491,  0.000000	      149.2867	              0	 
-  24	 STANDARD	      -107.6719	              1	                     	      162.6296	              0	 
-  25	 STANDARD	       227.6512	       37.73533	 1.560491,  0.000000	      191.0101	              0	 
-  26	 STANDARD	       -971.294	              1	                     	      190.4227	              0	 
-  27	 STANDARD	        2411.31	       35.23106	 1.560491,  0.000000	      189.0067	              0	 
-  28	 EVENASPH	      -172.4705	              1	                     	      187.1851	              0	 
-  29	 STANDARD	       127.1993	       35.97959	 1.560491,  0.000000	      152.4333	              0	 
-  30	 STANDARD	         590.64	       22.42016	                     	      138.0086	              0	 
-  31	 STANDARD	      -1136.136	       11.99985	 1.560491,  0.000000	      111.3569	              0	 
-  32	 STANDARD	       97.96584	       33.04815	                     	      91.42149	              0	 
-  33	 STANDARD	      -150.9556	       11.99974	 1.560491,  0.000000	      81.26422	              0	 
-  34	 EVENASPH	        119.446	       28.70477	                     	      89.87288	              0	 
-  35	 STANDARD	      -169.1017	       30.81084	 1.560491,  0.000000	      104.3146	              0	 
-  36	 STANDARD	      -143.5569	              1	                     	      128.2167	              0	 
-  37	 STANDARD	       6059.614	       27.24063	 1.560491,  0.000000	      144.7278	              0	 
-  38	 STANDARD	      -198.1522	              1	                     	       151.614	              0	 
-  39	 EVENASPH	       237.2669	       35.74459	 1.560491,  0.000000	       167.159	              0	 
-  40	 STANDARD	      -432.8178	              1	                     	      166.2602	              0	 
-  41	 STANDARD	       118.4626	        35.4886	 1.560491,  0.000000	      152.4417	              0	 
-  42	 STANDARD	       685.5955	       33.01715	                     	       143.317	              0	 
-  43	 STANDARD	       428.9176	             12	 1.560491,  0.000000	      104.3633	              0	 
-  44	 STANDARD	       227.0443	          20.51	                     	      93.27973	              0	 
-  45	 EVENASPH	      -102.0676	             10	 1.560491,  0.000000	      86.19394	              0	 
-  46	 STANDARD	       101.5573	       41.52513	                     	      79.60442	              0	 
-  47	 STANDARD	      -59.06192	       22.76853	 1.560491,  0.000000	       81.1965	              0	 
-  48	 EVENASPH	      -1043.527	       16.29045	                     	      106.5414	              0	 
-  49	 STANDARD	      -178.9359	       32.55577	 1.560491,  0.000000	      115.5061	              0	 
-  50	 STANDARD	      -106.3646	              1	                     	      135.4791	              0	 
-  51	 STANDARD	      -632.4352	       39.07925	 1.560491,  0.000000	      159.3355	              0	 
-  52	 STANDARD	       -174.987	              1	                     	      177.2566	              0	 
-  53	 STANDARD	       2805.478	       38.63664	 1.560491,  0.000000	      197.3865	              0	 
-  54	 STANDARD	      -294.4022	             14	                     	       205.364	              0	 
-  55	 STANDARD	       Infinity	            -13	                     	      213.9974	              0	 
-  56	 EVENASPH	       341.5156	       41.97387	 1.560491,  0.000000	      214.8069	              0	 
-  57	 STANDARD	      -613.0127	              1	                     	       214.218	              0	 
-  58	 STANDARD	       186.2216	       40.34355	 1.560491,  0.000000	      203.6421	              0	 
-  59	 STANDARD	       854.1074	      0.9996624	                     	      194.1295	              0	 
-  60	 STANDARD	       118.2104	       35.19025	 1.560491,  0.000000	      168.1834	              0	 
-  61	 STANDARD	        221.691	              1	                     	      151.8519	              0	 
-  62	 STANDARD	       93.83936	       85.99875	 1.560491,  0.000000	      130.3528	              0	 
-  63	 STANDARD	       Infinity	       1.793625	                WATER	      30.39222	              0	 
- IMA	 STANDARD	       Infinity	               	                     	      26.51386	              0	 
+   1	 STANDARD	       Infinity	             10	 1.560491,  0.000000	      127.0519	              0	 
+   2	 STANDARD	       Infinity	              1	                     	      130.3577	              0	 
+   3	 EVENASPH	        1188.66	       21.46822	 1.560491,  0.000000	      132.9431	              0	 
+   4	 STANDARD	      -325.0555	              1	                     	      134.6997	              0	 
+   5	 STANDARD	        155.617	       22.93493	 1.560491,  0.000000	      135.2866	              0	 
+   6	 STANDARD	       727.5369	       18.17489	                     	      131.9123	              0	 
+   7	 STANDARD	       -192.646	       14.99983	 1.560491,  0.000000	      130.3754	              0	 
+   8	 EVENASPH	       273.8814	       50.66551	                     	      130.8632	              0	 
+   9	 STANDARD	      -77.02075	       45.51634	 1.560491,  0.000000	      132.4539	              0	 
+  10	 STANDARD	      -114.6046	              1	                     	      178.5327	              0	 
+  11	 STANDARD	      -109987.5	       40.29374	 1.560491,  0.000000	      203.9939	              0	 
+  12	 STANDARD	      -208.7614	              1	                     	      208.5361	              0	 
+  13	 STANDARD	       312.0471	       37.89677	 1.560491,  0.000000	      205.8994	              0	 
+  14	 EVENASPH	      -391.3797	              1	                     	      202.5374	              0	 
+  15	 STANDARD	       140.7924	       38.27991	 1.560491,  0.000000	      179.7518	              0	 
+  16	 STANDARD	       595.0443	              1	                     	      169.0289	              0	 
+  17	 STANDARD	       89.63671	       32.20488	 1.560491,  0.000000	      134.8356	              0	 
+  18	 STANDARD	       111.6083	       19.05422	                     	      108.9545	              0	 
+  19	 EVENASPH	      -429.3971	       18.20966	 1.560491,  0.000000	      102.1752	              0	 
+  20	 STANDARD	       98.22608	       50.23233	                     	      74.75538	              0	 
+  21	 STANDARD	      -61.70331	        11.9999	 1.560491,  0.000000	      72.45053	              0	 
+  22	 STANDARD	       1661.483	       49.69153	                     	      91.23646	              0	 
+  23	 STANDARD	      -344.8297	       42.08524	 1.560491,  0.000000	      149.2591	              0	 
+  24	 STANDARD	      -107.6719	              1	                     	      162.6247	              0	 
+  25	 STANDARD	       227.6512	       37.73533	 1.560491,  0.000000	      189.8673	              0	 
+  26	 STANDARD	       -971.294	              1	                     	      189.1825	              0	 
+  27	 STANDARD	        2411.31	       35.23106	 1.560491,  0.000000	      187.7102	              0	 
+  28	 EVENASPH	      -172.4705	              1	                     	      185.7706	              0	 
+  29	 STANDARD	       127.1993	       35.97959	 1.560491,  0.000000	       151.044	              0	 
+  30	 STANDARD	         590.64	       22.42016	                     	      136.1914	              0	 
+  31	 STANDARD	      -1136.136	       11.99985	 1.560491,  0.000000	       109.165	              0	 
+  32	 STANDARD	       97.96584	       33.04815	                     	      89.56935	              0	 
+  33	 STANDARD	      -150.9556	       11.99974	 1.560491,  0.000000	      77.63401	              0	 
+  34	 EVENASPH	        119.446	       28.70477	                     	      78.37077	              0	 
+  35	 STANDARD	      -169.1017	       30.81084	 1.560491,  0.000000	      98.05022	              0	 
+  36	 STANDARD	      -143.5569	              1	                     	      123.1232	              0	 
+  37	 STANDARD	       6059.614	       27.24063	 1.560491,  0.000000	      139.7064	              0	 
+  38	 STANDARD	      -198.1522	              1	                     	      147.6502	              0	 
+  39	 EVENASPH	       237.2669	       35.74459	 1.560491,  0.000000	      165.3095	              0	 
+  40	 STANDARD	      -432.8178	              1	                     	       164.957	              0	 
+  41	 STANDARD	       118.4626	        35.4886	 1.560491,  0.000000	      154.5472	              0	 
+  42	 STANDARD	       685.5955	       33.01715	                     	      146.5636	              0	 
+  43	 STANDARD	       428.9176	             12	 1.560491,  0.000000	      110.7513	              0	 
+  44	 STANDARD	       227.0443	          20.51	                     	      100.0758	              0	 
+  45	 EVENASPH	      -102.0676	             10	 1.560491,  0.000000	      96.66079	              0	 
+  46	 STANDARD	       101.5573	       41.52513	                     	      91.83446	              0	 
+  47	 STANDARD	      -59.06192	       22.76853	 1.560491,  0.000000	      94.31672	              0	 
+  48	 EVENASPH	      -1043.527	       16.29045	                     	      138.8337	              0	 
+  49	 STANDARD	      -178.9359	       32.55577	 1.560491,  0.000000	      145.0567	              0	 
+  50	 STANDARD	      -106.3646	              1	                     	      160.5682	              0	 
+  51	 STANDARD	      -632.4352	       39.07925	 1.560491,  0.000000	      190.0533	              0	 
+  52	 STANDARD	       -174.987	              1	                     	      200.5047	              0	 
+  53	 STANDARD	       2805.478	       38.63664	 1.560491,  0.000000	       213.341	              0	 
+  54	 STANDARD	      -294.4022	             14	                     	      216.6461	              0	 
+ STO	 STANDARD	       Infinity	            -13	                     	      212.5912	              0	 
+  56	 EVENASPH	       341.5156	       41.97387	 1.560491,  0.000000	      213.3464	              0	 
+  57	 STANDARD	      -613.0127	              1	                     	      212.7623	              0	 
+  58	 STANDARD	       186.2216	       40.34355	 1.560491,  0.000000	      202.4456	              0	 
+  59	 STANDARD	       854.1074	      0.9996624	                     	      192.8256	              0	 
+  60	 STANDARD	       118.2104	       35.19025	 1.560491,  0.000000	      167.3981	              0	 
+  61	 STANDARD	        221.691	              1	                     	       150.936	              0	 
+  62	 STANDARD	       93.83936	       85.99875	 1.560491,  0.000000	      129.8059	              0	 
+  63	 STANDARD	       Infinity	       1.999818	 1.436800,  0.000000	      30.35039	              0	 
+ IMA	 STANDARD	       Infinity	               	                     	      26.50035	              0	 
  
 
 
@@ -216,7 +221,7 @@ Coefficient on r^12      :   3.3485569e-023
 Coefficient on r^14      :  -2.5433054e-027
 Coefficient on r^16      :                0
 
-Surface STO STANDARD 
+Surface  20 STANDARD 
 
 Surface  21 STANDARD 
 
@@ -326,7 +331,7 @@ Surface  53 STANDARD
 
 Surface  54 STANDARD 
 
-Surface  55 STANDARD 
+Surface STO STANDARD 
 
 Surface  56 EVENASPH 
 Coefficient on r^ 2      :                0
@@ -359,68 +364,68 @@ EDGE THICKNESS DATA:
 Surf           	Edge
  OBJ 	     40.000000
    1 	     10.000000
-   2 	      4.348608
-   3 	     11.686743
-   4 	     21.233377
-   5 	     11.789680
-   6 	      5.641400
-   7 	     31.543982
-   8 	     12.635682
-   9 	     42.121090
-  10 	     35.721875
-  11 	     18.329627
-  12 	     36.772123
-  13 	     16.639911
-  14 	     33.369312
-  15 	     17.825344
-  16 	     19.734465
-  17 	     19.143674
-  18 	      7.727896
-  19 	     24.104965
- STO 	     33.748132
-  21 	     24.442058
-  22 	     40.886986
-  23 	     13.166258
-  24 	     59.096814
-  25 	     12.055418
-  26 	      7.530405
-  27 	     12.261609
-  28 	     47.479626
-  29 	     14.661554
-  30 	     17.010300
-  31 	     24.683067
-  32 	     16.158873
-  33 	     26.198008
-  34 	     11.833067
-  35 	     23.945861
-  36 	     16.541706
-  37 	     11.734446
-  38 	     33.979009
-  39 	      9.781375
-  40 	     36.835909
-  41 	     11.466146
-  42 	     32.448005
-  43 	     13.656039
-  44 	      6.677257
-  45 	     27.115281
-  46 	     17.234914
-  47 	     37.481291
-  48 	      8.166916
-  49 	     17.772345
-  50 	     20.321896
-  51 	     20.012493
-  52 	     26.841180
-  53 	     18.412917
-  54 	     32.487237
-  55 	      3.045973
-  56 	     16.498028
-  57 	     40.731749
-  58 	     15.575037
-  59 	     30.596726
-  60 	     13.466995
-  61 	     13.920251
-  62 	     59.671328
-  63 	      1.793625
+   2 	      4.912484
+   3 	     10.501935
+   4 	     23.524328
+   5 	     10.460265
+   6 	      3.814705
+   7 	     34.166227
+   8 	      5.164308
+   9 	     40.483911
+  10 	     43.684271
+  11 	     12.437305
+  12 	     46.375290
+  13 	     11.857328
+  14 	     41.986752
+  15 	     11.893436
+  16 	     25.531626
+  17 	     15.839490
+  18 	      3.390905
+  19 	     27.063915
+  20 	     31.089704
+  21 	     24.379325
+  22 	     40.892475
+  23 	     13.166075
+  24 	     58.830807
+  25 	     12.379430
+  26 	      7.444191
+  27 	     12.548123
+  28 	     46.702209
+  29 	     15.071619
+  30 	     17.169718
+  31 	     24.147571
+  32 	     17.136239
+  33 	     23.607639
+  34 	     14.910437
+  35 	     24.203587
+  36 	     15.272403
+  37 	     12.572031
+  38 	     32.708380
+  39 	     10.370885
+  40 	     37.604252
+  41 	     10.743358
+  42 	     32.679102
+  43 	     13.992837
+  44 	      3.578232
+  45 	     32.322373
+  46 	      7.048491
+  47 	     43.553857
+  48 	      3.650542
+  49 	     11.319547
+  50 	     30.414455
+  51 	     14.694283
+  52 	     34.593508
+  53 	     15.955249
+  54 	     34.652737
+ STO 	      2.841664
+  56 	     16.831043
+  57 	     40.213995
+  58 	     15.889768
+  59 	     30.275503
+  60 	     13.696179
+  61 	     13.823688
+  62 	     59.934247
+  63 	      1.999818
  IMA 	      0.000000
  
 SOLVE AND VARIABLE DATA:
@@ -431,11 +436,11 @@ INDEX OF REFRACTION DATA:
 
 System Temperature:   20.0000 Celsius
 System Pressure   :    1.0000 Atmospheres
-Absolute air index:    1.000273 at wavelength 0.550000 µm
+Absolute air index:    1.000324 at wavelength 0.193000 µm
 Index data is relative to air at the system temperature and pressure.
 Wavelengths are measured in air at the system temperature and pressure.
  
-Surf                 	 Glass 	   Temp      	Pres  	   0.55000000
+Surf                 	 Glass 	   Temp      	Pres  	   0.19300000
    0 	                       	  20.00 	    1.00  	  1.0000000000	
    1              	   <MODEL>	  20.00 	   1.00 	  1.5604911600	
    2 	                       	  20.00 	    1.00  	  1.0000000000	
@@ -499,7 +504,7 @@ Surf                 	 Glass 	   Temp      	Pres  	   0.55000000
   60              	   <MODEL>	  20.00 	   1.00 	  1.5604911600	
   61 	                       	  20.00 	    1.00  	  1.0000000000	
   62              	   <MODEL>	  20.00 	   1.00 	  1.5604911600	
-  63 	                 WATER 	  20.00 	    1.00  	  1.3343209037	 9/03:  Fitted from data from Handbook of Optics, Vol 1, second edition
+  63              	   <MODEL>	  20.00 	   1.00 	  1.4368000000	
   64 	                       	  20.00 	    1.00  	  1.0000000000	
  
 THERMAL COEFFICIENT OF EXPANSION DATA:
@@ -568,7 +573,7 @@ Surf                  	 Glass     	   TCE * 10E-6
  60                 	 <MODEL> 	  0.0000000000
  61  	                         	  0.0000000000
  62                 	 <MODEL> 	  0.0000000000
- 63  	                 WATER   	  0.0000000000	 9/03:  Fitted from data from Handbook of Optics, Vol 1, second edition
+ 63                 	 <MODEL> 	  0.0000000000
  64  	                         	  0.0000000000
  
 GLOBAL VERTEX COORDINATES, ORIENTATIONS, AND ROTATION/OFFSET MATRICES:
@@ -837,7 +842,7 @@ Surf           	R11           	R12            	R13                 	X          	
 
  64 	  1.0000000000 	  0.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000 	
     	  0.0000000000 	  1.0000000000 	  0.0000000000 	 0.000000000E+000 	 0.000000000E+000
-    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 9.840949561E+002 	 0.000000000E+000
+    	  0.0000000000 	  0.0000000000 	  1.0000000000 	 9.843011499E+002 	 0.000000000E+000
 
  
 GLOBAL SURFACE CENTER OF CURVATURE POINTS:
@@ -925,49 +930,49 @@ for ray tracing purposes may be listed more than once yielding
 incorrect total mass estimates.
 
                             	 Volume cc   	Density g/cc       	Mass g
-Element surf   1 to 2   	    123.476077 	      0.000000 	      0.000000
-Element surf   3 to 4   	    219.578813 	      0.000000 	      0.000000
-Element surf   5 to 6   	    226.295459 	      0.000000 	      0.000000
-Element surf   7 to 8   	    270.909455 	      0.000000 	      0.000000
-Element surf   9 to 10  	   1079.699853 	      0.000000 	      0.000000
-Element surf  11 to 12  	    806.934931 	      0.000000 	      0.000000
-Element surf  13 to 14  	    705.058006 	      0.000000 	      0.000000
-Element surf  15 to 16  	    578.863356 	      0.000000 	      0.000000
-Element surf  17 to 18  	    320.843667 	      0.000000 	      0.000000
-Element surf  19 to 20  	    108.591417 	      0.000000 	      0.000000
-Element surf  21 to 22  	    133.026819 	      0.000000 	      0.000000
-Element surf  23 to 24  	    613.658715 	      0.000000 	      0.000000
-Element surf  25 to 26  	    717.873170 	      0.000000 	      0.000000
-Element surf  27 to 28  	    642.073134 	      0.000000 	      0.000000
-Element surf  29 to 30  	    477.248833 	      0.000000 	      0.000000
-Element surf  31 to 32  	    195.838143 	      0.000000 	      0.000000
-Element surf  33 to 34  	    124.117715 	      0.000000 	      0.000000
-Element surf  35 to 36  	    373.004780 	      0.000000 	      0.000000
-Element surf  37 to 38  	    353.271036 	      0.000000 	      0.000000
-Element surf  39 to 40  	    510.701094 	      0.000000 	      0.000000
-Element surf  41 to 42  	    443.670574 	      0.000000 	      0.000000
-Element surf  43 to 44  	    113.857937 	      0.000000 	      0.000000
-Element surf  45 to 46  	    111.492383 	      0.000000 	      0.000000
-Element surf  47 to 48  	    296.776655 	      0.000000 	      0.000000
-Element surf  49 to 50  	    388.717047 	      0.000000 	      0.000000
-Element surf  51 to 52  	    748.308082 	      0.000000 	      0.000000
-Element surf  53 to 54  	    945.965342 	      0.000000 	      0.000000
-Element surf  56 to 57  	   1053.494084 	      0.000000 	      0.000000
-Element surf  58 to 59  	    933.350914 	      0.000000 	      0.000000
-Element surf  60 to 61  	    589.430291 	      0.000000 	      0.000000
-Element surf  62 to 63  	    981.565624 	      0.000000 	      0.000000
-Element surf  63 to 64  	      1.301207 	      1.000000 	      1.301207
-Total Mass:                                           	      1.301207
+Element surf   1 to 2   	    133.463731 	      0.000000 	      0.000000
+Element surf   3 to 4   	    233.173875 	      0.000000 	      0.000000
+Element surf   5 to 6   	    243.008716 	      0.000000 	      0.000000
+Element surf   7 to 8   	    330.172572 	      0.000000 	      0.000000
+Element surf   9 to 10  	   1301.400880 	      0.000000 	      0.000000
+Element surf  11 to 12  	    911.921101 	      0.000000 	      0.000000
+Element surf  13 to 14  	    801.714624 	      0.000000 	      0.000000
+Element surf  15 to 16  	    663.203197 	      0.000000 	      0.000000
+Element surf  17 to 18  	    391.645074 	      0.000000 	      0.000000
+Element surf  19 to 20  	    201.496183 	      0.000000 	      0.000000
+Element surf  21 to 22  	    132.260973 	      0.000000 	      0.000000
+Element surf  23 to 24  	    613.631953 	      0.000000 	      0.000000
+Element surf  25 to 26  	    713.707881 	      0.000000 	      0.000000
+Element surf  27 to 28  	    637.459560 	      0.000000 	      0.000000
+Element surf  29 to 30  	    471.973028 	      0.000000 	      0.000000
+Element surf  31 to 32  	    185.066377 	      0.000000 	      0.000000
+Element surf  33 to 34  	     85.961654 	      0.000000 	      0.000000
+Element surf  35 to 36  	    344.516000 	      0.000000 	      0.000000
+Element surf  37 to 38  	    341.998292 	      0.000000 	      0.000000
+Element surf  39 to 40  	    505.855423 	      0.000000 	      0.000000
+Element surf  41 to 42  	    449.653943 	      0.000000 	      0.000000
+Element surf  43 to 44  	    130.069142 	      0.000000 	      0.000000
+Element surf  45 to 46  	    158.387532 	      0.000000 	      0.000000
+Element surf  47 to 48  	    592.473168 	      0.000000 	      0.000000
+Element surf  49 to 50  	    496.575330 	      0.000000 	      0.000000
+Element surf  51 to 52  	    876.723526 	      0.000000 	      0.000000
+Element surf  53 to 54  	   1009.697714 	      0.000000 	      0.000000
+Element surf  56 to 57  	   1045.335200 	      0.000000 	      0.000000
+Element surf  58 to 59  	    927.125756 	      0.000000 	      0.000000
+Element surf  60 to 61  	    585.935537 	      0.000000 	      0.000000
+Element surf  62 to 63  	    974.882949 	      0.000000 	      0.000000
+Element surf  63 to 64  	      1.446802 	      0.000000 	      0.000000
+Total Mass:                                           	      0.000000
  
 F/# DATA:
 
 F/# calculations consider vignetting factors and ignore surface apertures.
 
-     Wavelength:	     	    0.550000    	
+     Wavelength:	     	    0.193000    	
 #	            Field       	Tan       	Sag
-1	             0.00 mm:	   0.5486 	   0.5486
-2	            37.50 mm:	   0.5436 	   0.5481
-3	            53.00 mm:	   0.5734 	   0.5477
+1	             0.00 mm:	   0.5000 	   0.5000
+2	            37.50 mm:	   0.5003 	   0.5419
+3	            53.00 mm:	   0.5000 	   0.5409
  
 CARDINAL POINTS:
 
@@ -976,13 +981,13 @@ Image space positions are measured with respect to the image surface.
 The index in both the object space and image space is considered.
 
                                  	Object Space           	Image Space
-W = 	0.550000	(Primary)
+W = 	0.193000	(Primary)
 Focal Length          : 	       -3895.847346 	        3895.847346
-Focal Planes          : 	      -15623.352955 	         974.011746
-Principal Planes      : 	      -11727.505609 	       -2921.835600
-Anti-Principal Planes : 	      -19519.200301 	        4869.859092
-Nodal Planes          : 	      -11727.505609 	       -2921.835600
-Anti-Nodal Planes     : 	      -19519.200301 	        4869.859092
+Focal Planes          : 	      -15623.352955 	         973.964113
+Principal Planes      : 	      -11727.505609 	       -2921.883232
+Anti-Principal Planes : 	      -19519.200301 	        4869.811459
+Nodal Planes          : 	      -11727.505609 	       -2921.883232
+Anti-Nodal Planes     : 	      -19519.200301 	        4869.811459
  
 PHYSICAL OPTICS PROPAGATION SETTINGS SUMMARY:
 
@@ -1126,7 +1131,7 @@ Do Not Rescale Beam Size Using Ray Data: Off
 Use Angular Spectrum Propagator        : Off
 Use X-Axis Reference                   : Off
 Output Pilot Radius                    : Best Fit
- STO STANDARD                    
+  20 STANDARD                    
 Use Rays To Propagate To Next Surface  : Off
 Recompute Pilot Beam                   : Off
 Do Not Rescale Beam Size Using Ray Data: Off
@@ -1371,7 +1376,7 @@ Do Not Rescale Beam Size Using Ray Data: Off
 Use Angular Spectrum Propagator        : Off
 Use X-Axis Reference                   : Off
 Output Pilot Radius                    : Best Fit
-  55 STANDARD                    
+ STO STANDARD                    
 Use Rays To Propagate To Next Surface  : Off
 Recompute Pilot Beam                   : Off
 Do Not Rescale Beam Size Using Ray Data: Off
@@ -1445,9 +1450,9 @@ Output Pilot Radius                    : Best Fit
 FILES USED:
 
 Zemax File
-  E:\SEND_TO_LAB\Shafer2007.zmx
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\7301707.zmx
 Session File
-  E:\SEND_TO_LAB\Shafer2007.ZDA
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\7301707.ZDA
 Glass Catalogs
   C:\Users\nh\Documents\Zemax\GLASSCAT\SCHOTT.AGF
   C:\Users\nh\Documents\Zemax\GLASSCAT\MISC.AGF
