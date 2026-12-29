@@ -1,8 +1,8 @@
 System/Prescription Data
 
-File : C:\Users\nh\repos\LensLibrary\10281683.zmx
+File : G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\10281683.zmx
 Title: US Patent 10,281,683
-Date : 6/23/2021
+Date : 2026-12-29
 
 
 GENERAL LENS DATA:
@@ -26,26 +26,26 @@ OPD Modulo 2 Pi         :	Off
 Temperature (C)         : 	   2.00000E+001
 Pressure (ATM)          : 	   1.00000E+000
 Adjust Index Data To Environment  :	Off
-Effective Focal Length  :	         4.69334	(in air at system temperature and pressure)
-Effective Focal Length  :	         4.69334	(in image space)
-Back Focal Length       :	       0.5416625
+Effective Focal Length  :	        4.707183	(in air at system temperature and pressure)
+Effective Focal Length  :	        4.707183	(in image space)
+Back Focal Length       :	       0.5443306
 Total Track             :	               7
-Image Space F/#         :	        1.706669
-Paraxial Working F/#    :	        1.706669
-Working F/#             :	        1.711047
-Image Space NA          :	        0.281151
+Image Space F/#         :	        1.711703
+Paraxial Working F/#    :	        1.711703
+Working F/#             :	        1.715925
+Image Space NA          :	       0.2803893
 Object Space NA         :	      1.375e-010
 Stop Radius             :	           1.375
-Paraxial Image Height   :	        1.708236
+Paraxial Image Height   :	        1.713274
 Paraxial Magnification  :	               0
 Entrance Pupil Diameter :	            2.75
 Entrance Pupil Position :	          1.4759
-Exit Pupil Diameter     :	        1.823606
-Exit Pupil Position     :	        -3.12063
+Exit Pupil Diameter     :	        1.810612
+Exit Pupil Position     :	       -3.104898
 Field Type              : 	Angle in degrees
 Maximum Radial Field    :	              20
 Primary Wavelength [µm] :	       0.5875618
-Angular Magnification   :	        1.508001
+Angular Magnification   :	        1.518824
 Lens Units              :	   Millimeters
 Source Units            :	   Watts 
 Analysis Units          :	   Watts/cm^2 
@@ -91,10 +91,10 @@ Surf       	Type        	Radius        	Thickness           	Glass        	Diame
   12	 EVENASPH	         2.1215	         0.6038	 1.545000, 56.000000	      2.197841	             -1	 
   13	 EVENASPH	         3.9866	         0.6618	                     	      1.988278	              0	 
   14	 EVENASPH	         4.7486	         0.5109	 1.545000, 56.000000	      2.673318	             -1	 
-  15	 EVENASPH	          1.799	         0.2311	                     	      2.857817	             -1	 
+  15	 EVENASPH	         1.7799	         0.2311	                     	      2.857817	             -1	 
   16	 STANDARD	       Infinity	            0.2	 1.517000, 64.200000	      2.874387	              0	 
   17	 STANDARD	       Infinity	           0.55	                     	      2.911797	              0	 
- IMA	 STANDARD	       Infinity	               	                     	      3.501213	              0	 
+ IMA	 STANDARD	       Infinity	               	                     	      3.514626	              0	 
  
 
 
@@ -258,8 +258,8 @@ Surf           	Edge
   11 	      0.492840
   12 	      0.524933
   13 	      0.403955
-  14 	      0.823400
-  15 	      0.057998
+  14 	      0.829490
+  15 	      0.051908
   16 	      0.200000
   17 	      0.550000
  IMA 	      0.000000
@@ -428,7 +428,7 @@ Surf             	X              	Y              	Z
  12 	  0.0000000000 	  0.0000000000 	  2.1715000000 	
  13 	  0.0000000000 	  0.0000000000 	  4.6404000000 	
  14 	  0.0000000000 	  0.0000000000 	  6.0642000000 	
- 15 	  0.0000000000 	  0.0000000000 	  3.6255000000 	
+ 15 	  0.0000000000 	  0.0000000000 	  3.6064000000 	
  16              	-              	-              	- 	
  17              	-              	-              	- 	
  18              	-              	-              	- 	
@@ -452,7 +452,7 @@ Element surf   6 to 7   	      0.001707 	      0.000000 	      0.000000
 Element surf   8 to 9   	      0.002901 	      0.000000 	      0.000000
 Element surf  10 to 11  	      0.001680 	      0.000000 	      0.000000
 Element surf  12 to 13  	      0.002136 	      0.000000 	      0.000000
-Element surf  14 to 15  	      0.004411 	      0.000000 	      0.000000
+Element surf  14 to 15  	      0.004430 	      0.000000 	      0.000000
 Element surf  16 to 17  	      0.001332 	      0.000000 	      0.000000
 Total Mass:                                           	      0.000000
  
@@ -462,9 +462,9 @@ F/# calculations consider vignetting factors and ignore surface apertures.
 
      Wavelength:	     	    0.486133    	     	    0.587562    	     	    0.656273    	
 #	            Field       	Tan       	Sag      	Tan       	Sag      	Tan       	Sag
-1	          0.00 (deg):	   1.7170 	   1.7170	   1.7110 	   1.7110	   1.7108 	   1.7108
-2	         10.00 (deg):	   1.7546 	   1.7542	   1.7492 	   1.7486	   1.7492 	   1.7485
-3	         20.00 (deg):	   3.5054 	   2.0197	   3.5118 	   2.0107	   3.5163 	   2.0093
+1	          0.00 (deg):	   1.7220 	   1.7220	   1.7159 	   1.7159	   1.7156 	   1.7156
+2	         10.00 (deg):	   1.7585 	   1.7595	   1.7529 	   1.7537	   1.7530 	   1.7536
+3	         20.00 (deg):	   3.4852 	   2.0255	   3.4919 	   2.0163	   3.4966 	   2.0148
  
 CARDINAL POINTS:
 
@@ -474,28 +474,28 @@ The index in both the object space and image space is considered.
 
                                  	Object Space           	Image Space
 W = 	0.486133	
-Focal Length          : 	          -4.671934 	           4.671934
-Focal Planes          : 	          -5.612220 	          -0.024653
-Principal Planes      : 	          -0.940287 	          -4.696587
-Anti-Principal Planes : 	         -10.284154 	           4.647281
-Nodal Planes          : 	          -0.940287 	          -4.696587
-Anti-Nodal Planes     : 	         -10.284154 	           4.647281
+Focal Length          : 	          -4.685625 	           4.685625
+Focal Planes          : 	          -5.684271 	          -0.022051
+Principal Planes      : 	          -0.998645 	          -4.707676
+Anti-Principal Planes : 	         -10.369896 	           4.663574
+Nodal Planes          : 	          -0.998645 	          -4.707676
+Anti-Nodal Planes     : 	         -10.369896 	           4.663574
 
 W = 	0.587562	(Primary)
-Focal Length          : 	          -4.693340 	           4.693340
-Focal Planes          : 	          -5.601660 	          -0.008338
-Principal Planes      : 	          -0.908321 	          -4.701677
-Anti-Principal Planes : 	         -10.295000 	           4.685002
-Nodal Planes          : 	          -0.908321 	          -4.701677
-Anti-Nodal Planes     : 	         -10.295000 	           4.685002
+Focal Length          : 	          -4.707183 	           4.707183
+Focal Planes          : 	          -5.673481 	          -0.005669
+Principal Planes      : 	          -0.966298 	          -4.712852
+Anti-Principal Planes : 	         -10.380663 	           4.701513
+Nodal Planes          : 	          -0.966298 	          -4.712852
+Anti-Nodal Planes     : 	         -10.380663 	           4.701513
 
 W = 	0.656273	
-Focal Length          : 	          -4.705942 	           4.705942
-Focal Planes          : 	          -5.603169 	           0.000626
-Principal Planes      : 	          -0.897227 	          -4.705316
-Anti-Principal Planes : 	         -10.309110 	           4.706567
-Nodal Planes          : 	          -0.897227 	          -4.705316
-Anti-Nodal Planes     : 	         -10.309110 	           4.706567
+Focal Length          : 	          -4.719887 	           4.719887
+Focal Planes          : 	          -5.674985 	           0.003333
+Principal Planes      : 	          -0.955099 	          -4.716553
+Anti-Principal Planes : 	         -10.394872 	           4.723220
+Nodal Planes          : 	          -0.955099 	          -4.716553
+Anti-Nodal Planes     : 	         -10.394872 	           4.723220
  
 PHYSICAL OPTICS PROPAGATION SETTINGS SUMMARY:
 
@@ -636,9 +636,9 @@ Output Pilot Radius                    : Best Fit
 FILES USED:
 
 Zemax File
-  C:\Users\nh\repos\LensLibrary\10281683.zmx
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\10281683.zmx
 Session File
-  C:\Users\nh\repos\LensLibrary\10281683.ZDA
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\10281683.ZDA
 Glass Catalogs
   C:\Users\nh\Documents\Zemax\GLASSCAT\SCHOTT.AGF
 Coating Data

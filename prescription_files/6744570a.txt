@@ -1,8 +1,8 @@
 System/Prescription Data
 
-File : C:\Users\nh\repos\LensLibrary\zemax_files\6744570a.zmx
+File : G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\6744570a.zmx
 Title: 
-Date : 6/12/2021
+Date : 2026-12-29
 
 
 GENERAL LENS DATA:
@@ -32,7 +32,7 @@ Back Focal Length       :	       0.5437664
 Total Track             :	        9.283766
 Image Space F/#         :	               4
 Paraxial Working F/#    :	               4
-Working F/#             :	         3.99558
+Working F/#             :	        3.996082
 Image Space NA          :	       0.1240347
 Object Space NA         :	   9.089664e-011
 Stop Radius             :	       0.7258037
@@ -81,14 +81,14 @@ Surf       	Type        	Radius        	Thickness           	Glass        	Diame
    2	 EVENASPH	         16.802	          0.593	                     	       2.34769	             15	 
  STO	 STANDARD	       Infinity	          1.343	                     	      1.464755	              0	 
    4	 EVENASPH	         -3.817	          1.377	 1.530480, 55.720000	      2.682061	              1	 
-   5	 EVENASPH	         -1.576	          0.447	                     	      3.389337	         -0.733	 
-   6	 EVENASPH	          -2.73	          1.686	 1.583400, 30.230000	      3.735249	          -0.98	 
-   7	 EVENASPH	          -4.28	            0.1	                     	      5.013395	              0	 
-   8	 EVENASPH	         -5.779	          0.833	 1.530480, 55.720000	      5.229999	              0	 
-   9	 EVENASPH	          5.219	            0.5	                     	      6.544817	         -3.456	 
-  10	 STANDARD	       Infinity	            0.7	 1.516800, 64.200000	       7.16185	              0	 
-  11	 STANDARD	       Infinity	      0.5437664	                     	      7.547323	              0	 
- IMA	 STANDARD	       Infinity	               	                     	       8.02781	              0	 
+   5	 EVENASPH	         -1.576	          0.447	                     	      3.460656	         -0.733	 
+   6	 EVENASPH	          -2.73	          1.686	 1.583400, 30.230000	      3.987033	          -0.98	 
+   7	 EVENASPH	          -4.28	            0.1	                     	      5.655379	              0	 
+   8	 EVENASPH	         -5.779	          0.833	 1.530480, 55.720000	      5.955421	              0	 
+   9	 EVENASPH	          5.219	            0.5	                     	       7.14378	         -3.456	 
+  10	 STANDARD	       Infinity	            0.7	 1.516800, 64.200000	      7.635139	              0	 
+  11	 STANDARD	       Infinity	      0.5437664	                     	      7.868585	              0	 
+ IMA	 STANDARD	       Infinity	               	                     	      8.155502	              0	 
  
 
 
@@ -133,7 +133,7 @@ Coefficient on r^ 2      :                0
 Coefficient on r^ 4      :       -0.0038537
 Coefficient on r^ 6      :       0.00064572
 Coefficient on r^ 8      :      -0.00020007
-Coefficient on r^10      :      4.8166e-034
+Coefficient on r^10      :       0.00048166
 Coefficient on r^12      :                0
 Coefficient on r^14      :                0
 Coefficient on r^16      :                0
@@ -190,12 +190,12 @@ Surf           	Edge
    1 	      0.791532
    2 	      0.541455
  STO 	      1.041715
-   4 	      0.653186
-   5 	      0.766231
-   6 	      1.580998
-   7 	      0.285375
-   8 	      1.260200
-   9 	      0.698294
+   4 	      0.719051
+   5 	      0.597795
+   6 	      1.427315
+   7 	      0.340909
+   8 	      1.203917
+   9 	      0.955298
   10 	      0.700000
   11 	      0.543766
  IMA 	      0.000000
@@ -335,10 +335,10 @@ incorrect total mass estimates.
 
                             	 Volume cc   	Density g/cc       	Mass g
 Element surf   1 to 2   	      0.008357 	      0.000000 	      0.000000
-Element surf   4 to 5   	      0.009823 	      0.000000 	      0.000000
-Element surf   6 to 7   	      0.035614 	      0.000000 	      0.000000
-Element surf   8 to 9   	      0.044483 	      0.000000 	      0.000000
-Element surf  10 to 11  	      0.031317 	      0.000000 	      0.000000
+Element surf   4 to 5   	      0.010246 	      0.000000 	      0.000000
+Element surf   6 to 7   	      0.044811 	      0.000000 	      0.000000
+Element surf   8 to 9   	      0.054908 	      0.000000 	      0.000000
+Element surf  10 to 11  	      0.034039 	      0.000000 	      0.000000
 Total Mass:                                           	      0.000000
  
 F/# DATA:
@@ -347,9 +347,9 @@ F/# calculations consider vignetting factors and ignore surface apertures.
 
      Wavelength:	     	    0.486133    	     	    0.587562    	     	    0.656273    	
 #	            Field       	Tan       	Sag      	Tan       	Sag      	Tan       	Sag
-1	          0.00 (deg):	   3.9477 	   3.9477	   3.9956 	   3.9956	   4.0182 	   4.0182
-2	         20.00 (deg):	   3.7777 	   4.0371	   3.7856 	   4.0735	   3.7894 	   4.0905
-3	         30.00 (deg):	   5.7482 	   3.8880	   5.6304 	   3.9119	   5.5816 	   3.9229
+1	          0.00 (deg):	   3.9482 	   3.9482	   3.9961 	   3.9961	   4.0187 	   4.0187
+2	         20.00 (deg):	   4.0429 	   4.1382	   4.0528 	   4.1757	   4.0574 	   4.1932
+3	         30.00 (deg):	   5.8527 	   4.4556	   5.7793 	   4.4800	   5.7491 	   4.4912
  
 CARDINAL POINTS:
 
@@ -479,9 +479,9 @@ Output Pilot Radius                    : Best Fit
 FILES USED:
 
 Zemax File
-  C:\Users\nh\repos\LensLibrary\zemax_files\6744570a.zmx
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\6744570a.zmx
 Session File
-  C:\Users\nh\repos\LensLibrary\zemax_files\6744570a.ZDA
+  G:\SEND_TO_LAB\LensLibrary - jremillard version\zemax_files\6744570a.ZDA
 Glass Catalogs
   C:\Users\nh\Documents\Zemax\GLASSCAT\SCHOTT.AGF
 Coating Data
