@@ -1,15 +1,15 @@
                                                                     image_space
 filename               lens_type                focal_length(mm)        f-number        FFOV(deg)        N_surfaces        N_elements        ref
 528155                 camera                   239.89                  8               53.2             8                 6                 Goerz1894
-895045a                camera                   93.2                    12.5            60.0             6                 4                 Rudolph1908
-895045b                camera                   79.4                    12.5            60.0             4                 4                 Rudolph1908
+895045a                camera                   101.1                   12.5            60.0             6                 4                 Rudolph1908
+895045b                camera                   100.0                   12.5            60.0             4                 4                 Rudolph1908
 1792917                camera                   100.2                   4.5             65.0             10                6                 Merte1931
 1843519                camera                   100.0                   2.2             16.0             6                 4                 Richter1932
 1975678                camera                   92.6                    1.5             42.0             10                7                 Bertele1934
 1998704a               camera                   100.0                   2.0             13.7             9                 6                 Bertele1935
 1998704b               camera                   100.4                   2.8             18.0             8                 5                 Bertele1935
-2031792a               camera                   66.5                    12.5            90.0             8                 4                 Richter1936
-2031792b               camera                   78.9                    12.5            90.0             8                 4                 Richter1936
+2031792a               camera                   66.0                    12.5            90.0             8                 4                 Richter1936
+2031792b               camera                   76.0                    12.5            90.0             8                 4                 Richter1936
 2076190                camera                   101.4                   1.6             16.0             8                 5                 Wood1937
 2117252a               camera                   100.6                   6.0             50.0             10                6                 Lee1938
 2453260                camera                   100.0                   2.7             28.0             6                 3                 Pestrekov1948
@@ -24,7 +24,7 @@ Smith1998b             camera_tessar            52.0                    3.5     
 7558005a               cell_phone               4.55                    3.0             64.4             8                 4                 Yasuhiko2009
 7558005b               cell_phone               4.55                    3.0             64.4             8                 4                 Yasuhiko2009
 7558005c               cell_phone               4.58                    3.0             64.4             8                 4                 Yasuhiko2009
-10281683               cell_phone               4.69                    1.7             40.0             12                6                 Yao2019
+10281683               cell_phone               4.71                    1.7             40.0             12                6                 Yao2019
 
 Miyamoto1964           wide_view                8.0                     0.12            180.0            16                10                Miyamoto1964
 Yan2016a               wide_view                16.0                    2.84            180.0            15                8                 Yan2016
@@ -55,7 +55,7 @@ filename               lens_type                focal_length(mm)        NA      
 4505553                microscope_objective      1.62                   0.64              0.514           17                11                Asoma1985
 5000548a               microscope_objective     16.3                    0.25              0.8             8                 4                 Mercado1991
 5000548b               microscope_objective     17.8                    0.25              0.8             8                 4                 Mercado1991
-6016226                microscope_objective      1.0                    0.56              1.673           28                18                Arisawa2000
+6016226                microscope_objective      1.0                    0.62              1.673           28                18                Arisawa2000
 Kidger2004             microscope_objective      4.5                    0.55              0.315           16                9                 Kidger2004
 Yu2024                 microscope_objective     20.0                    0.5               6.6             10                6                 Yu2024
 
@@ -79,7 +79,7 @@ Dyson1959              projection_lens_Dyson    350.5                   0.47    
 
                                                                         object_space      object          image
 filename               lens_type                focal_length(mm)        NA                FFOV(mm)        FFOV(mm)        N_surfaces        N_elements        ref
-7301707                lithography_lens                                 0.68              106.0           26.5            62                31                Shafer2007
+7301707                lithography_lens                                 1.10              106.0           26.5            62                31                Shafer2007
 7301707-spherical      lithography_lens                                 0.68              106.0           26.5            62                31                Shafer2007 (but using only spherical surfaces)
 
                                                                         image_space
